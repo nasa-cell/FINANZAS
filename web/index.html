@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Financiero Pro</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="panel">
+    <div class="header">
+      <div class="logo-3d">💎</div>
+      <h1>Panel Financiero</h1>
+      <p>Servidor local: <strong>http://127.0.0.1:5000/</strong></p>
+    </div>
+
+    <div class="botones">
+      <button class="btn-primary" onclick="ejecutarAccion('resultados')">
+        <span class="icon-3d">📊</span>
+        <span>Resultados</span>
+      </button>
+      <button class="btn-secondary" onclick="ejecutarAccion('informes')">
+        <span class="icon-3d">📑</span>
+        <span>Informes</span>
+      </button>
+      <button class="btn-success" onclick="ejecutarAccion('modelos')">
+        <span class="icon-3d">🧠</span>
+        <span>Modelos</span>
+      </button>
+      <button class="btn-danger" onclick="ejecutarAccion('eliminar')">
+        <span class="icon-3d">🗑️</span>
+        <span>Limpiar</span>
+      </button>
+    </div>
+
+    <div class="panel-footer">
+        <div id="indicador" class="indicador-estado"></div>
+      <div id="estado" class="estado">Listo para procesar</div>
+      <div id="contador" class="contador">Tiempo transcurrido: 0s</div>
+      <div id="resultado" class="resultado">Seleccione una tarea en el panel superior.</div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

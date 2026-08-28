@@ -1,0 +1,7 @@
+{
+  "nombre": "TensorFlow",
+  "ruta": "D:\\descargas\\proyectos finales\\proyecto_finanzas\\modelos\\modelo_tensorflow.h5",
+  "accuracy": 0.5154159665107727,
+  "loss": 0.72697514295578,
+  "epochs": 55
+}

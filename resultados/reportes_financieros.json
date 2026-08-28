@@ -1,0 +1,490 @@
+{
+  "AAPL": {
+    "url_filing": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+    "oraciones_relevantes": {
+      "ingresos": [
+        {
+          "original": "During 2025, the Company’s net sales through its direct and indirect distribution channels accounted for 40% and 60%, respectively, of total net sales.",
+          "traduccion": "Durante 2025, las ventas netas de la Compañía a través de sus canales de distribución directos e indirectos representaron el 40% y el 60%, respectivamente, de las ventas netas totales."
+        },
+        {
+          "original": "Business Seasonality and Product Introductions The Company has historically experienced higher net sales in its first quarter compared to other quarters in its fiscal year due in part to seasonal holiday demand.",
+          "traduccion": "Estacionalidad del negocio y presentaciones de productos Históricamente, la compañía ha experimentado mayores ventas netas en su primer trimestre en comparación con otros trimestres de su año fiscal debido en parte a la demanda de vacaciones estacionales."
+        },
+        {
+          "original": "Additionally, new product and service introductions can significantly impact net sales, cost of sales and operating expenses.",
+          "traduccion": "Además, la introducción de nuevos productos y servicios puede afectar significativamente las ventas netas, el costo de ventas y los gastos operativos."
+        }
+      ],
+      "riesgos": [
+        {
+          "original": "Quantitative and Qualitative Disclosures About Market Risk 27 Item 8.",
+          "traduccion": "Divulgaciones Cuantitativas y Cualitativas sobre Riesgo de Mercado 27 Punto 8."
+        },
+        {
+          "original": "Form 10-K Summary 57 This Annual Report on Form 10-K (“Form 10-K”) contains forward-looking statements, within the meaning of the Private Securities Litigation Reform Act of 1995, that involve risks and uncertainties.",
+          "traduccion": "Resumen del Formulario 10-K 57 Este Informe Anual en el Formulario 10-K (“Formulario 10-K”) contiene declaraciones prospectivas, dentro del significado de la Ley de Reforma de Litigios sobre Valores Privados de 1995, que implican riesgos e incertidumbres."
+        },
+        {
+          "original": "Factors that might cause such differences include, but are not limited to, those discussed in Part I, Item 1A of this Form 10-K under the heading “Risk Factors.” The Company assumes no obligation to revise or update any forward-looking statements for any reason, except as required by law.",
+          "traduccion": "Los factores que podrían causar tales diferencias incluyen, entre otros, los analizados en la Parte I, Punto 1A de este Formulario 10-K bajo el título \"Factores de riesgo\". La Compañía no asume ninguna obligación de revisar o actualizar ninguna declaración prospectiva por ningún motivo, excepto según lo exija la ley."
+        }
+      ],
+      "crecimiento": [
+        {
+          "original": "The Company is focused on expanding its market opportunities related to smartphones, personal computers, tablets, wearables and accessories, and services.",
+          "traduccion": "La Compañía se centra en ampliar sus oportunidades de mercado relacionadas con teléfonos inteligentes, computadoras personales, tabletas, dispositivos portátiles, accesorios y servicios."
+        },
+        {
+          "original": "The Company has a minority market share in the global smartphone, personal computer, tablet and wearables markets, and some of the markets in which the Company competes have from time to time experienced little to no growth or contracted overall.",
+          "traduccion": "La Compañía tiene una participación de mercado minoritaria en los mercados globales de teléfonos inteligentes, computadoras personales, tabletas y dispositivos portátiles, y algunos de los mercados en los que compite la Compañía de vez en cuando han experimentado poco o ningún crecimiento o se han contraído en general."
+        },
+        {
+          "original": "Restrictions on international trade can increase the cost or limit the availability of the Company’s products and the components and rare earths and other raw materials that go into them.",
+          "traduccion": "Las restricciones al comercio internacional pueden aumentar el costo o limitar la disponibilidad de los productos de la Compañía y los componentes, las tierras raras y otras materias primas que los componen."
+        }
+      ],
+      "rentabilidad": [
+        {
+          "original": "Competition The markets for the Company’s products and services are highly competitive and are characterized by aggressive price competition, downward pressure on gross margins, continual improvement in product performance, and price sensitivity on the part of consumers and businesses.",
+          "traduccion": "Competencia Los mercados para los productos y servicios de la Compañía son altamente competitivos y se caracterizan por una agresiva competencia de precios, presión a la baja sobre los márgenes brutos, mejora continua en el desempeño del producto y sensibilidad a los precios por parte de los consumidores y las empresas."
+        },
+        {
+          "original": "Competition has been particularly intense as competitors have aggressively cut prices and lowered product margins.",
+          "traduccion": "La competencia ha sido particularmente intensa ya que los competidores han reducido agresivamente los precios y reducido los márgenes de los productos."
+        },
+        {
+          "original": "Certain competitors have the resources, experience or cost structures to provide products and services at little or no profit or even at a loss.",
+          "traduccion": "Ciertos competidores tienen los recursos, la experiencia o las estructuras de costos para ofrecer productos y servicios con poca o ninguna ganancia o incluso con pérdidas."
+        }
+      ]
+    }
+  },
+  "MSFT": {
+    "url_filing": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+    "oraciones_relevantes": {
+      "ingresos": [
+        {
+          "original": "Microsoft 365 Commercial revenue is mainly affected by a combination of continued installed base growth and average revenue per user expansion, as well as the continued shift from Office licensed on-premises to Microsoft 365.",
+          "traduccion": "Los ingresos comerciales de Microsoft 365 se ven afectados principalmente por una combinación de crecimiento continuo de la base instalada y expansión de los ingresos promedio por usuario, así como por el cambio continuo de Office con licencia local a Microsoft 365."
+        },
+        {
+          "original": "Microsoft 365 Consumer cloud revenue and Office Consumer products revenue is mainly affected by the percentage of customers that buy Office with their new devices and the continued shift from Office licensed on-premises to Microsoft 365 Consumer subscriptions.",
+          "traduccion": "Los ingresos de la nube de Microsoft 365 Consumer y los ingresos de los productos de Office Consumer se ven afectados principalmente por el porcentaje de clientes que compran Office con sus nuevos dispositivos y el cambio continuo de las licencias de Office locales a suscripciones de Microsoft 365 Consumer."
+        },
+        {
+          "original": "Microsoft 365 Consumer cloud revenue is also affected by the demand for communication and storage through Outlook.com and OneDrive, which is largely driven by subscriptions and advertising.",
+          "traduccion": "Los ingresos de la nube de Microsoft 365 Consumer también se ven afectados por la demanda de comunicación y almacenamiento a través de Outlook.com y OneDrive, que está impulsada en gran medida por las suscripciones y la publicidad."
+        }
+      ],
+      "riesgos": [
+        {
+          "original": "Quantitative and Qualitative Disclosures About Market Risk 49 Item 8.",
+          "traduccion": "Divulgaciones Cuantitativas y Cualitativas sobre Riesgo de Mercado 49 Punto 8."
+        },
+        {
+          "original": "Forward-looking statements may appear throughout this report, including the following sections: “Business” (Part I, Item 1 of this Form 10-K), “Risk Factors” (Part I, Item 1A of this Form 10-K), and “Management’s Discussion and Analysis of Financial Condition and Results of Operations” (Part II, Item 7 of this Form 10-K).",
+          "traduccion": "Las declaraciones prospectivas pueden aparecer a lo largo de este informe, incluidas las siguientes secciones: “Negocios” (Parte I, Punto 1 de este Formulario 10-K), “Factores de riesgo” (Parte I, Punto 1A de este Formulario 10-K) y “Discusión y análisis de la administración de la situación financiera y los resultados de las operaciones” (Parte II, Punto 7 de este Formulario 10-K)."
+        },
+        {
+          "original": "Forward-looking statements are based on current expectations and assumptions that are subject to risks and uncertainties that may cause actual results to differ materially.",
+          "traduccion": "Las declaraciones prospectivas se basan en expectativas y suposiciones actuales que están sujetas a riesgos e incertidumbres que pueden causar que los resultados reales difieran materialmente."
+        }
+      ],
+      "crecimiento": [
+        {
+          "original": "We strive to create opportunity, growth, and impact in every country around the world.",
+          "traduccion": "Nos esforzamos por crear oportunidades, crecimiento e impacto en todos los países del mundo."
+        },
+        {
+          "original": "Our goal is to lead the industry in several distinct areas of technology over the long term, which we expect will translate to sustained growth.",
+          "traduccion": "Nuestro objetivo es liderar la industria en varias áreas distintas de tecnología a largo plazo, lo que esperamos se traduzca en un crecimiento sostenido."
+        },
+        {
+          "original": "• Leveraging Windows to fuel our cloud business, grow our share of the PC market, and drive increased engagement with our services like Microsoft Edge, Bing, Copilot, Microsoft Teams, Microsoft 365 Consumer, XBOX Game Pass, and more.",
+          "traduccion": null
+        }
+      ],
+      "rentabilidad": [
+        {
+          "original": "Establishing significant scale in the marketplace is necessary to meet consumer demand and to achieve and maintain attractive margins.",
+          "traduccion": "Es necesario establecer una escala significativa en el mercado para satisfacer la demanda de los consumidores y lograr y mantener márgenes atractivos."
+        },
+        {
+          "original": "Expansion of our vertically-integrated capabilities, including developing proprietary hardware, infrastructure, and artificial intelligence (“AI”) models, could increase our cost structure, reduce margins, and expose us to operational risks.",
+          "traduccion": "La expansión de nuestras capacidades integradas verticalmente, incluido el desarrollo de hardware, infraestructura y modelos de inteligencia artificial (“IA”) patentados, podría aumentar nuestra estructura de costos, reducir los márgenes y exponernos a riesgos operativos."
+        },
+        {
+          "original": "Competing with operating systems licensed at low or no cost may decrease our PC operating system margins.",
+          "traduccion": "Competir con sistemas operativos con licencia a bajo costo o sin costo alguno puede disminuir los márgenes de nuestros sistemas operativos para PC."
+        }
+      ]
+    }
+  },
+  "TSLA": {
+    "url_filing": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026003952/tsla-20251231.htm",
+    "oraciones_relevantes": {
+      "ingresos": [
+        {
+          "original": "Additionally, the automotive segment also includes services and other, which includes sales of used vehicles, non-warranty maintenance services and collision, paid Supercharging sessions, automotive insurance business revenue, part sales and retail merchandise sales.",
+          "traduccion": "Además, el segmento automotriz también incluye servicios y otros, que incluyen ventas de vehículos usados, servicios de mantenimiento sin garantía y colisiones, sesiones de Supercarga pagadas, ingresos del negocio de seguros automotrices, ventas de repuestos y ventas minoristas de mercancías."
+        },
+        {
+          "original": "Sales of these credits are recognized within automotive regulatory credits revenue in our consolidated statements of operations included elsewhere in this Annual Report on Form 10-K.",
+          "traduccion": "Las ventas de estos créditos se reconocen dentro de los ingresos por créditos regulatorios automotrices en nuestros estados de operaciones consolidados incluidos en otra parte de este Informe Anual en el Formulario 10-K."
+        },
+        {
+          "original": "In such transactions, they are included as a component of energy generation and storage revenues in our consolidated statements of operations included elsewhere in this Annual Report on Form 10-K.",
+          "traduccion": "En dichas transacciones, se incluyen como un componente de los ingresos por generación y almacenamiento de energía en nuestros estados de operaciones consolidados incluidos en otra parte de este Informe Anual en el Formulario 10-K."
+        }
+      ],
+      "riesgos": [
+        {
+          "original": "Quantitative and Qualitative Disclosures about Market Risk 44 Item 8.",
+          "traduccion": "Divulgaciones Cuantitativas y Cualitativas sobre Riesgos de Mercado 44 Punto 8."
+        },
+        {
+          "original": "Forward-looking statements are based on assumptions with respect to the future and management’s current expectations, involve certain risks and uncertainties and are not guarantees.",
+          "traduccion": "Las declaraciones prospectivas se basan en suposiciones con respecto al futuro y las expectativas actuales de la administración, implican ciertos riesgos e incertidumbres y no son garantías."
+        },
+        {
+          "original": "The discussion of such risks is not an indication that any such risks have occurred at the time of this filing.",
+          "traduccion": "La discusión de dichos riesgos no es una indicación de que dichos riesgos hayan ocurrido en el momento de esta presentación."
+        }
+      ],
+      "crecimiento": [
+        {
+          "original": "We expect this service will open access to an expanded customer base as modes of transportation evolve, and, along with products such as FSD (Supervised) subscriptions, unlock the potential to advance a service-driven business model based on AI, software and fleet-based profits.",
+          "traduccion": "Esperamos que este servicio abra el acceso a una base de clientes ampliada a medida que evolucionen los modos de transporte y, junto con productos como las suscripciones FSD (supervisadas), libere el potencial para avanzar en un modelo de negocio impulsado por servicios basado en inteligencia artificial, software y ganancias basadas en flotas."
+        },
+        {
+          "original": "As AI infrastructure drives rapid load growth, Megapack helps to, among other things, increase utilization of existing generation and transmission capacity, resulting in a more efficient use of the electric grid.",
+          "traduccion": "A medida que la infraestructura de IA impulsa un rápido crecimiento de la carga, Megapack ayuda, entre otras cosas, a aumentar la utilización de la capacidad de generación y transmisión existente, lo que resulta en un uso más eficiente de la red eléctrica."
+        },
+        {
+          "original": "We offer dual motor powertrain vehicles, which use two electric motors to maximize traction and performance in an all-wheel drive configuration, as well as vehicle powertrain technology featuring three electric motors for further increased performance in certain versions of Model S and Model X, Cybertruck and the Tesla Semi.",
+          "traduccion": "Ofrecemos vehículos con tren motriz de doble motor, que utilizan dos motores eléctricos para maximizar la tracción y el rendimiento en una configuración de tracción total, así como tecnología de tren motriz del vehículo con tres motores eléctricos para aumentar aún más el rendimiento en ciertas versiones del Model S y Model X, Cybertruck y Tesla Semi."
+        }
+      ],
+      "rentabilidad": [
+        {
+          "original": "We expect this service will open access to an expanded customer base as modes of transportation evolve, and, along with products such as FSD (Supervised) subscriptions, unlock the potential to advance a service-driven business model based on AI, software and fleet-based profits.",
+          "traduccion": "Esperamos que este servicio abra el acceso a una base de clientes ampliada a medida que evolucionen los modos de transporte y, junto con productos como las suscripciones FSD (supervisadas), libere el potencial para avanzar en un modelo de negocio impulsado por servicios basado en inteligencia artificial, software y ganancias basadas en flotas."
+        },
+        {
+          "original": "If we are not successful in achieving these goals, we could face delays in establishing and/or sustaining our product ramps or be unable to meet our related cost and profitability targets.",
+          "traduccion": "Si no logramos lograr estos objetivos, podríamos enfrentar retrasos en el establecimiento y/o mantenimiento de nuestras rampas de productos o no poder cumplir con nuestros objetivos de costos y rentabilidad relacionados."
+        },
+        {
+          "original": "Any reduced availability of these materials may impact our access to cells and our growth, and any increases in their prices may reduce our profitability if we cannot recoup such costs through increased prices.",
+          "traduccion": "Cualquier disponibilidad reducida de estos materiales puede afectar nuestro acceso a las células y nuestro crecimiento, y cualquier aumento en sus precios puede reducir nuestra rentabilidad si no podemos recuperar dichos costos mediante aumentos de precios."
+        }
+      ]
+    }
+  },
+  "AMZN": {
+    "url_filing": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+    "oraciones_relevantes": {
+      "ingresos": [
+        {
+          "original": "Information on our net sales is contained in Item 8 of Part II, “Financial Statements and Supplementary Data — Note 10 — Segment Information.” Consumers We serve consumers through our online and physical stores and focus on selection, price, and convenience.",
+          "traduccion": "La información sobre nuestras ventas netas está contenida en el Punto 8 de la Parte II, “Estados financieros y datos complementarios – Nota 10 – Información por segmentos”. Consumidores Atendemos a los consumidores a través de nuestras tiendas físicas y en línea y nos enfocamos en la selección, el precio y la conveniencia."
+        },
+        {
+          "original": "Our International Operations Expose Us to a Number of Risks Our international activities are significant to our revenues and profits, and we plan to further expand internationally.",
+          "traduccion": "Nuestras operaciones internacionales nos exponen a una serie de riesgos Nuestras actividades internacionales son importantes para nuestros ingresos y ganancias, y planeamos expandirnos aún más a nivel internacional."
+        },
+        {
+          "original": "Our failure to stock or restock popular products in sufficient amounts such that we fail to meet customer demand could significantly affect our revenue and our future growth.",
+          "traduccion": "Nuestra incapacidad para almacenar o reabastecer productos populares en cantidades suficientes, de modo que no podamos satisfacer la demanda de los clientes, podría afectar significativamente nuestros ingresos y nuestro crecimiento futuro."
+        }
+      ],
+      "riesgos": [
+        {
+          "original": "Quantitative and Qualitative Disclosures About Market Risk 31 Item 8.",
+          "traduccion": "Divulgaciones Cuantitativas y Cualitativas sobre Riesgo de Mercado 31 Punto 8."
+        },
+        {
+          "original": "See Item 1A of Part I — “Risk Factors.” As used herein, “Amazon.com,” “we,” “our,” and similar terms include Amazon.com, Inc.",
+          "traduccion": "Consulte el punto 1A de la Parte I: “Factores de riesgo”. Tal como se utiliza en este documento, “Amazon.com”, “nosotros”, “nuestro” y términos similares incluyen Amazon.com, Inc."
+        },
+        {
+          "original": "Risk Factors Please carefully consider the following discussion of significant factors, events, and uncertainties that make an investment in our securities risky.",
+          "traduccion": "Factores de riesgo Considere cuidadosamente la siguiente discusión sobre factores, eventos e incertidumbres importantes que hacen que una inversión en nuestros valores sea riesgosa."
+        }
+      ],
+      "crecimiento": [
+        {
+          "original": "Competition for qualified personnel is intense, particularly for software engineers, computer scientists, and other technical staff (including for artificial intelligence and machine learning technologies), and constrained labor markets have increased competition for personnel across other parts of our business.",
+          "traduccion": "La competencia por personal calificado es intensa, particularmente para ingenieros de software, científicos informáticos y otro personal técnico (incluidas las tecnologías de inteligencia artificial y aprendizaje automático), y los mercados laborales restringidos han aumentado la competencia por el personal en otras partes de nuestro negocio."
+        },
+        {
+          "original": "The events and consequences discussed in these risk factors could, in circumstances we may or may not be able to accurately predict, recognize, or control, have a material adverse effect on our business, growth, reputation, prospects, financial condition, operating results (including components of our financial results), cash flows, liquidity, and stock price.",
+          "traduccion": "Los eventos y consecuencias discutidos en estos factores de riesgo podrían, en circunstancias que podamos o no predecir, reconocer o controlar con precisión, tener un efecto material adverso en nuestro negocio, crecimiento, reputación, perspectivas, situación financiera, resultados operativos (incluidos los componentes de nuestros resultados financieros), flujos de efectivo, liquidez y precio de las acciones."
+        },
+        {
+          "original": "Competition continues to intensify, including with the development of new business models and the entry of new and well-funded competitors, and as our competitors enter into business combinations or alliances and established companies in other market segments expand to become competitive with our business.",
+          "traduccion": "La competencia continúa intensificándose, incluso con el desarrollo de nuevos modelos de negocios y la entrada de competidores nuevos y bien financiados, y a medida que nuestros competidores entran en combinaciones o alianzas de negocios y las empresas establecidas en otros segmentos del mercado se expanden para volverse competitivas con nuestro negocio."
+        }
+      ],
+      "rentabilidad": [
+        {
+          "original": "As a result of competition, our product and service offerings may not be successful, we may fail to gain or may lose business, and we may be required to increase our spending or lower prices, any of which could materially reduce our sales and profits.",
+          "traduccion": "Como resultado de la competencia, nuestras ofertas de productos y servicios pueden no tener éxito, es posible que no consigamos ganar o perder negocios, y es posible que se nos exija aumentar nuestros gastos o bajar los precios, cualquiera de los cuales podría reducir materialmente nuestras ventas y ganancias."
+        },
+        {
+          "original": "In addition, profitability or other intended benefits, if any, in our newer activities (including development and adoption of automation, artificial intelligence, and machine learning technologies for customer and internal use), may not meet our expectations, and we may not be successful enough in these newer activities to recoup our investments in them, which investments are often significant.",
+          "traduccion": "Además, la rentabilidad u otros beneficios previstos, si los hubiera, en nuestras actividades más nuevas (incluido el desarrollo y la adopción de tecnologías de automatización, inteligencia artificial y aprendizaje automático para uso interno y del cliente) pueden no cumplir con nuestras expectativas, y es posible que no tengamos suficiente éxito en estas actividades más nuevas para recuperar nuestras inversiones en ellas, inversiones que a menudo son significativas."
+        },
+        {
+          "original": "Our International Operations Expose Us to a Number of Risks Our international activities are significant to our revenues and profits, and we plan to further expand internationally.",
+          "traduccion": "Nuestras operaciones internacionales nos exponen a una serie de riesgos Nuestras actividades internacionales son importantes para nuestros ingresos y ganancias, y planeamos expandirnos aún más a nivel internacional."
+        }
+      ]
+    }
+  },
+  "GOOGL": {
+    "url_filing": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000018/goog-20251231.htm",
+    "oraciones_relevantes": {
+      "ingresos": [
+        {
+          "original": "Google Services generates revenues primarily by delivering both performance and brand advertising that appears on Google Search & other properties, YouTube, and Google Network partners' properties (\"Google Network properties\").",
+          "traduccion": "Los Servicios de Google generan ingresos principalmente al ofrecer publicidad de marca y de rendimiento que aparece en la Búsqueda de Google y otras propiedades, YouTube y las propiedades de los socios de la red de Google (\"propiedades de la red de Google\")."
+        },
+        {
+          "original": "Google Cloud Through our Google Cloud Platform and Google Workspace offerings, Google Cloud generates revenues primarily from consumption-based fees and subscriptions for infrastructure, platform, applications, and other cloud services.",
+          "traduccion": "Google Cloud A través de nuestras ofertas de Google Cloud Platform y Google Workspace, Google Cloud genera ingresos principalmente a partir de tarifas basadas en el consumo y suscripciones para infraestructura, plataforma, aplicaciones y otros servicios en la nube."
+        },
+        {
+          "original": "While these early-stage businesses naturally come with considerable uncertainty, some of them are already generating revenue and making important strides in their industries.",
+          "traduccion": "Si bien estos negocios en etapa inicial naturalmente conllevan una incertidumbre considerable, algunos de ellos ya están generando ingresos y logrando avances importantes en sus industrias."
+        }
+      ],
+      "riesgos": [
+        {
+          "original": "Quantitative and Qualitative Disclosures About Market Risk 41 Item 8.",
+          "traduccion": "Divulgaciones Cuantitativas y Cualitativas sobre Riesgo de Mercado 41 Punto 8."
+        },
+        {
+          "original": "Given these risks and uncertainties, readers are cautioned not to place undue reliance on such forward-looking statements.",
+          "traduccion": "Dados estos riesgos e incertidumbres, se advierte a los lectores que no confíen indebidamente en dichas declaraciones prospectivas."
+        },
+        {
+          "original": "While these early-stage businesses naturally come with considerable uncertainty, some of them are already generating revenue and making important strides in their industries.",
+          "traduccion": "Si bien estos negocios en etapa inicial naturalmente conllevan una incertidumbre considerable, algunos de ellos ya están generando ingresos y logrando avances importantes en sus industrias."
+        }
+      ],
+      "crecimiento": [
+        {
+          "original": "We are focused on building an even more helpful Google for everyone, and we aspire to give everyone the tools they need to increase their knowledge, health, happiness, and success.",
+          "traduccion": "Estamos enfocados en construir un Google aún más útil para todos y aspiramos a brindarles a todos las herramientas que necesitan para aumentar su conocimiento, salud, felicidad y éxito."
+        },
+        {
+          "original": "Google Cloud helps customers build for the future, improve productivity, reduce costs, and unlock new growth engines.",
+          "traduccion": "Google Cloud ayuda a los clientes a construir para el futuro, mejorar la productividad, reducir costos y desbloquear nuevos motores de crecimiento."
+        },
+        {
+          "original": "We offer industry-leading benefits and programs to take care of the diverse needs of our employees and their families, including opportunities for career growth and development, resources to support their financial health, and access to excellent healthcare choices.",
+          "traduccion": "Ofrecemos beneficios y programas líderes en la industria para atender las diversas necesidades de nuestros empleados y sus familias, incluidas oportunidades de crecimiento y desarrollo profesional, recursos para respaldar su salud financiera y acceso a excelentes opciones de atención médica."
+        }
+      ],
+      "rentabilidad": [
+        {
+          "original": "These investment areas face intense competition from large, experienced, and well-funded competitors, and our offerings, many of which involve the development of new and emerging technologies, may not be successful, or be able to compete effectively or operate at sufficient levels of profitability.",
+          "traduccion": "Estas áreas de inversión enfrentan una intensa competencia de competidores grandes, experimentados y bien financiados, y nuestras ofertas, muchas de las cuales involucran el desarrollo de tecnologías nuevas y emergentes, pueden no tener éxito o no ser capaces de competir de manera efectiva u operar con niveles suficientes de rentabilidad."
+        },
+        {
+          "original": "Our revenue growth rate could decline over time, and we may experience downward pressure on our operating margin in the future.",
+          "traduccion": "Nuestra tasa de crecimiento de ingresos podría disminuir con el tiempo y es posible que experimentemos una presión a la baja en nuestro margen operativo en el futuro."
+        },
+        {
+          "original": "We may experience downward pressure on our operating margin resulting from a variety of factors.",
+          "traduccion": "Es posible que experimentemos una presión a la baja sobre nuestro margen operativo como resultado de una variedad de factores."
+        }
+      ]
+    }
+  },
+  "NVDA": {
+    "url_filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+    "oraciones_relevantes": {
+      "ingresos": [
+        {
+          "original": "Our desktop gaming products typically see stronger revenue in the second half of our fiscal year.",
+          "traduccion": "Nuestros productos de juegos de escritorio generalmente obtienen mayores ingresos en la segunda mitad de nuestro año fiscal."
+        },
+        {
+          "original": "We generated approximately $60 million in H20 revenue under those licenses.",
+          "traduccion": "Generamos aproximadamente $60 millones en ingresos H20 bajo esas licencias."
+        },
+        {
+          "original": "USG officials expressed an expectation that the USG will receive 15% or more of the revenue generated from licensed sales of our products, but the USG did not publish a regulation codifying such requirement.",
+          "traduccion": "Los funcionarios del Gobierno de los Estados Unidos expresaron su expectativa de que el Gobierno de los Estados Unidos reciba el 15% o más de los ingresos generados por las ventas autorizadas de nuestros productos, pero el Gobierno de los Estados Unidos no publicó una regulación que codifique dicho requisito."
+        }
+      ],
+      "riesgos": [
+        {
+          "original": "Quantitative and Qualitative Disclosures About Market Risk 44 Item 8.",
+          "traduccion": "Divulgaciones Cuantitativas y Cualitativas sobre Riesgo de Mercado 44 Punto 8."
+        },
+        {
+          "original": "These statements involve known and unknown risks, uncertainties and other factors, which may cause our actual results, performance, time frames or achievements to be materially different from any future results, performance, time frames or achievements expressed or implied by the forward-looking statements.",
+          "traduccion": "Estas declaraciones implican riesgos, incertidumbres y otros factores conocidos y desconocidos, que pueden causar que nuestros resultados, desempeño, plazos o logros reales sean materialmente diferentes de cualquier resultado, desempeño, plazos o logros futuros expresados ​​o implícitos en las declaraciones prospectivas."
+        },
+        {
+          "original": "We discuss many of these risks, uncertainties, and other factors in this Annual Report on Form 10-K in greater detail under the heading “Risk Factors.” Given these risks, uncertainties, and other factors, you should not place undue reliance on these forward-looking statements.",
+          "traduccion": "Analizamos muchos de estos riesgos, incertidumbres y otros factores en este Informe Anual en el Formulario 10-K con mayor detalle bajo el título \"Factores de riesgo\". Dados estos riesgos, incertidumbres y otros factores, no debe confiar indebidamente en estas declaraciones prospectivas."
+        }
+      ],
+      "crecimiento": [
+        {
+          "original": "The large and growing number of developers and installed base across our platforms strengthens our ecosystem and increases the value of our platform for our customers.",
+          "traduccion": "El gran y creciente número de desarrolladores y base instalada en nuestras plataformas fortalece nuestro ecosistema y aumenta el valor de nuestra plataforma para nuestros clientes."
+        },
+        {
+          "original": "Our invention of the GPU in 1999 sparked the growth of the PC gaming market and redefined computer graphics.",
+          "traduccion": "Nuestra invención de la GPU en 1999 provocó el crecimiento del mercado de juegos de PC y redefinió los gráficos por computadora."
+        },
+        {
+          "original": "Our acquisition of Mellanox in 2020 expanded our offerings to include networking, enabled our platforms to be data center scale, and led to the introduction of a new processor class – the data processing unit, or DPU.",
+          "traduccion": "Nuestra adquisición de Mellanox en 2020 amplió nuestra oferta para incluir redes, permitió que nuestras plataformas tuvieran la escala de un centro de datos y condujo a la introducción de una nueva clase de procesador: la unidad de procesamiento de datos o DPU."
+        }
+      ],
+      "rentabilidad": [
+        {
+          "original": "All of these factors may negatively impact our gross margins and financial results.",
+          "traduccion": "Todos estos factores pueden afectar negativamente nuestros márgenes brutos y resultados financieros."
+        },
+        {
+          "original": "For example, our gross margins in the second quarter of fiscal year 2025 were negatively impacted by inventory provisions for low-yielding Blackwell material.",
+          "traduccion": "Por ejemplo, nuestros márgenes brutos en el segundo trimestre del año fiscal 2025 se vieron afectados negativamente por las provisiones de inventario para material Blackwell de bajo rendimiento."
+        },
+        {
+          "original": "Inability to fulfill orders, delayed sales, lower margins or lost customers as a result of these disruptions could adversely affect our financial results, stock price and reputation.",
+          "traduccion": "La incapacidad de cumplir con los pedidos, las ventas retrasadas, los márgenes más bajos o la pérdida de clientes como resultado de estas interrupciones podrían afectar negativamente nuestros resultados financieros, el precio de las acciones y la reputación."
+        }
+      ]
+    }
+  },
+  "META": {
+    "url_filing": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm",
+    "oraciones_relevantes": {
+      "ingresos": [
+        {
+          "original": "We report our estimates of the numbers of our daily active people (DAP) and average revenue per person (ARPP) (collectively, our \"Family metrics\") based on the activity of users who visited at least one of Facebook, Instagram, Messenger, and WhatsApp (collectively, our \"Family\" of products) during the applicable period of measurement.",
+          "traduccion": "Informamos nuestras estimaciones de la cantidad de personas activas diarias (DAP) y los ingresos promedio por persona (ARPP) (colectivamente, nuestras \"Métricas familiares\") en función de la actividad de los usuarios que visitaron al menos uno de Facebook, Instagram, Messenger y WhatsApp (colectivamente, nuestra \"Familia\" de productos) durante el período de medición aplicable."
+        },
+        {
+          "original": "User Geography Our estimates for revenue by user location, as well as year-over-year percentage changes in ad impressions delivered and the average price per ad by user location, are also affected by data limitations and other challenges in measuring user geography.",
+          "traduccion": "Geografía del usuario Nuestras estimaciones de ingresos por ubicación del usuario, así como los cambios porcentuales año tras año en las impresiones de anuncios entregadas y el precio promedio por anuncio por ubicación del usuario, también se ven afectados por las limitaciones de datos y otros desafíos al medir la geografía del usuario."
+        },
+        {
+          "original": "Revenue and Investments We report financial results for two segments: Family of Apps (FoA) and Reality Labs (RL).",
+          "traduccion": null
+        }
+      ],
+      "riesgos": [
+        {
+          "original": "Quantitative and Qualitative Disclosures About Market Risk 80 Item 8.",
+          "traduccion": "Divulgaciones Cuantitativas y Cualitativas sobre Riesgo de Mercado 80 Tema 8."
+        },
+        {
+          "original": "These forward-looking statements are subject to a number of risks, uncertainties and assumptions, including those described in Part I, Item 1A, \"Risk Factors\" in this Annual Report on Form 10-K.",
+          "traduccion": "Estas declaraciones prospectivas están sujetas a una serie de riesgos, incertidumbres y suposiciones, incluidos los descritos en la Parte I, Punto 1A, \"Factores de riesgo\" de este Informe Anual en el Formulario 10-K."
+        },
+        {
+          "original": "It is not possible for our management to predict all risks, nor can we assess the impact of all factors on our business or the extent to which any factor, or combination of factors, may cause actual results to differ materially from those contained in any forward-looking statements we may make.",
+          "traduccion": "No es posible para nuestra administración predecir todos los riesgos, ni podemos evaluar el impacto de todos los factores en nuestro negocio o el grado en que cualquier factor, o combinación de factores, puede causar que los resultados reales difieran materialmente de aquellos contenidos en cualquier declaración prospectiva que podamos hacer."
+        }
+      ],
+      "crecimiento": [
+        {
+          "original": "In addition, our data limitations may affect our understanding of certain details of our business and increase the risk of error for our Family metrics estimates.",
+          "traduccion": "Además, nuestras limitaciones de datos pueden afectar nuestra comprensión de ciertos detalles de nuestro negocio y aumentar el riesgo de error en nuestras estimaciones de métricas familiares."
+        },
+        {
+          "original": "We believe the increase compared to our prior estimation was a result of the methodology update described above.",
+          "traduccion": "Creemos que el aumento en comparación con nuestra estimación anterior fue resultado de la actualización de la metodología descrita anteriormente."
+        },
+        {
+          "original": "Historically, the increases in our computing needs have been driven by growth in our user base as well as engagement with products like video and VR.",
+          "traduccion": "Históricamente, los aumentos en nuestras necesidades informáticas han sido impulsados ​​por el crecimiento de nuestra base de usuarios, así como por el compromiso con productos como video y realidad virtual."
+        }
+      ],
+      "rentabilidad": [
+        {
+          "original": "We generally do not intend to update previously disclosed Family metrics for any such inaccuracies or adjustments that are within the error margins disclosed below.",
+          "traduccion": "Por lo general, no tenemos la intención de actualizar las métricas familiares previamente divulgadas para detectar imprecisiones o ajustes que se encuentren dentro de los márgenes de error que se describen a continuación."
+        },
+        {
+          "original": "While we expect the error margin for our Family metrics to vary from period to period, we estimate that such margin generally will be approximately 3% of our worldwide DAP.",
+          "traduccion": "Si bien esperamos que el margen de error de nuestras métricas familiares varíe de un período a otro, estimamos que dicho margen generalmente será aproximadamente el 3 % de nuestro DAP mundial."
+        },
+        {
+          "original": "At our scale, it is very difficult to attribute multiple user accounts within and across products to individual people, and it is possible that the actual numbers of unique people using our products may vary significantly from our estimates, potentially beyond our estimated error margins.",
+          "traduccion": "A nuestra escala, es muy difícil atribuir múltiples cuentas de usuario dentro y entre productos a personas individuales, y es posible que el número real de personas únicas que utilizan nuestros productos pueda variar significativamente de nuestras estimaciones, potencialmente más allá de nuestros márgenes de error estimados."
+        }
+      ]
+    }
+  },
+  "NFLX": {
+    "url_filing": "https://www.sec.gov/Archives/edgar/data/1065280/000106528026000034/nflx-20251231.htm",
+    "oraciones_relevantes": {
+      "ingresos": [
+        {
+          "original": "Our revenues are primarily derived from monthly membership fees for services related to streaming content to our members.",
+          "traduccion": "Nuestros ingresos se derivan principalmente de las cuotas mensuales de membresía por servicios relacionados con la transmisión de contenido a nuestros miembros."
+        },
+        {
+          "original": "If we do not grow as expected, given, in particular, that our content costs are largely fixed in nature, we may not be able to adjust our expenditures or increase our revenues, including by adjusting membership pricing, commensurate with the lowered growth rate such that our margins, liquidity and results of operations may be adversely impacted.",
+          "traduccion": "Si no crecemos como se espera, dado, en particular, que nuestros costos de contenido son en gran medida de naturaleza fija, es posible que no podamos ajustar nuestros gastos o aumentar nuestros ingresos, incluso ajustando los precios de membresía, de manera proporcional a la tasa de crecimiento reducida, de modo que nuestros márgenes, liquidez y resultados de operaciones puedan verse afectados negativamente."
+        },
+        {
+          "original": "If we do not continuously provide value to our members, including making improvements to our service in a manner that is favorably received by them, our revenue, results of operations and business will be adversely affected.",
+          "traduccion": "Si no brindamos valor continuamente a nuestros miembros, incluida la realización de mejoras a nuestro servicio de una manera que sean recibidas favorablemente por ellos, nuestros ingresos, resultados de operaciones y negocios se verán afectados negativamente."
+        }
+      ],
+      "riesgos": [
+        {
+          "original": "Quantitative and Qualitative Disclosures About Market Risk 29 Item 8.",
+          "traduccion": "Divulgaciones Cuantitativas y Cualitativas sobre Riesgo de Mercado 29 Punto 8."
+        },
+        {
+          "original": "These forward-looking statements are subject to risks and uncertainties that could cause actual results and events to differ.",
+          "traduccion": "Estas declaraciones prospectivas están sujetas a riesgos e incertidumbres que podrían causar que los resultados y eventos reales difieran."
+        },
+        {
+          "original": "A detailed discussion of these and other risks and uncertainties that could cause actual results and events to differ materially from such forward-looking statements is included throughout this filing and particularly in Item 1A: “ Risk Factors ” section set forth in this Annual Report on Form 10-K.",
+          "traduccion": "A lo largo de esta presentación y particularmente en el Punto 1A: sección “Factores de riesgo” establecida en este Informe Anual en el Formulario 10-K, se incluye una discusión detallada de estos y otros riesgos e incertidumbres que podrían causar que los resultados y eventos reales difieran materialmente de dichas declaraciones prospectivas."
+        }
+      ],
+      "crecimiento": [
+        {
+          "original": "We are seeing some of these legacy regulatory frameworks be updated and expanded to address services like ours.",
+          "traduccion": "Estamos viendo que algunos de estos marcos regulatorios heredados se actualizan y amplían para abordar servicios como el nuestro."
+        },
+        {
+          "original": "We believe that our approach to human capital resources has been instrumental in our growth, and has made Netflix a desirable destination for employees.",
+          "traduccion": "Creemos que nuestro enfoque hacia los recursos de capital humano ha sido fundamental para nuestro crecimiento y ha convertido a Netflix en un destino deseable para los empleados."
+        },
+        {
+          "original": "Our penetration and growth rates have fluctuated and vary across the jurisdictions where we provide our service.",
+          "traduccion": "Nuestras tasas de penetración y crecimiento han fluctuado y varían según las jurisdicciones donde brindamos nuestro servicio."
+        }
+      ],
+      "rentabilidad": [
+        {
+          "original": "Our core strategy is to grow our business globally within the parameters of our operating margin target.",
+          "traduccion": "Nuestra estrategia principal es hacer crecer nuestro negocio a nivel mundial dentro de los parámetros de nuestro objetivo de margen operativo."
+        },
+        {
+          "original": "If we do not grow as expected, given, in particular, that our content costs are largely fixed in nature, we may not be able to adjust our expenditures or increase our revenues, including by adjusting membership pricing, commensurate with the lowered growth rate such that our margins, liquidity and results of operations may be adversely impacted.",
+          "traduccion": "Si no crecemos como se espera, dado, en particular, que nuestros costos de contenido son en gran medida de naturaleza fija, es posible que no podamos ajustar nuestros gastos o aumentar nuestros ingresos, incluso ajustando los precios de membresía, de manera proporcional a la tasa de crecimiento reducida, de modo que nuestros márgenes, liquidez y resultados de operaciones puedan verse afectados negativamente."
+        },
+        {
+          "original": "If we are unable to successfully or profitably compete with current and new competitors and win moments of truth, our business will be adversely affected, and we may not be able to increase or maintain market share, revenues or profitability.",
+          "traduccion": "Si no podemos competir de manera exitosa o rentable con competidores actuales y nuevos y ganar momentos de verdad, nuestro negocio se verá afectado negativamente y es posible que no podamos aumentar o mantener la participación de mercado, los ingresos o la rentabilidad."
+        }
+      ]
+    }
+  }
+}

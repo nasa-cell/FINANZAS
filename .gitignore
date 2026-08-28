@@ -1,0 +1,26 @@
+# Entorno virtual
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Restos de depuración de instalación (no forman parte del proyecto)
+wheel_check/
+
+# Logs
+logs/*.log
+logs/*.txt
+logs/cache/
+
+# Editor / IDE
+.vscode/
+.qodo/
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,19 @@
+{
+  "generar_informe_pdf_mejorado": [
+    {
+      "timestamp": "2026-08-20T21:44:41.822470",
+      "duracion_segundos": 2.769,
+      "detalles": "Exitoso"
+    },
+    {
+      "timestamp": "2026-08-20T21:44:47.840143",
+      "duracion_segundos": 0.45,
+      "detalles": "Exitoso"
+    },
+    {
+      "timestamp": "2026-08-23T19:58:24.852935",
+      "duracion_segundos": 0.939,
+      "detalles": "Exitoso"
+    }
+  ]
+}

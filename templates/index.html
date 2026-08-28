@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Predicción Financiera Pro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/css/main.css">
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo-section">
+                <div class="logo-icon">📊</div>
+                <div class="logo-text">
+                    <h1>Finance Prediction Pro</h1>
+                    <p>Sistema Inteligente de Análisis Financiero</p>
+                </div>
+            </div>
+            <div class="status-indicator">
+                <span class="status-dot" id="statusDot"></span>
+                <span id="statusText">Conectado</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="nav-section">
+                <h3>ANÁLISIS</h3>
+                <button class="nav-btn active" onclick="cambiarSección('dashboard')">
+                    <span>📈</span> Dashboard
+                </button>
+                <button class="nav-btn" onclick="cambiarSección('gráficos')">
+                    <span>📊</span> Gráficos
+                </button>
+                <button class="nav-btn" onclick="cambiarSección('métricas')">
+                    <span>📉</span> Métricas
+                </button>
+            </div>
+
+            <div class="nav-section">
+                <h3>PROCESOS</h3>
+                <button class="nav-btn" onclick="ejecutarProceso('resultados')">
+                    <span>⚙️</span> Generar Análisis
+                </button>
+                <button class="nav-btn" onclick="ejecutarProceso('informes')">
+                    <span>📄</span> Generar Informe
+                </button>
+                <button class="nav-btn" onclick="ejecutarProceso('modelos')">
+                    <span>🧠</span> Entrenar Modelos
+                </button>
+                <button class="nav-btn" onclick="generarReportesPDF()">
+                    <span>📑</span> PDF Reportes Financieros
+                </button>
+            </div>
+
+            <div class="nav-section">
+                <h3>UTILIDADES</h3>
+                <button class="nav-btn nav-danger" onclick="ejecutarProceso('eliminar')">
+                    <span>🗑️</span> Limpiar Datos
+                </button>
+            </div>
+        </nav>
+
+        <!-- Content Area -->
+        <section class="content">
+            <!-- Dashboard Section -->
+            <div class="section active" id="dashboard-section">
+                <div class="section-header">
+                    <h2>Dashboard Principal</h2>
+                    <p>Monitoreo y control de procesos en tiempo real</p>
+                </div>
+
+                <div class="dashboard-grid">
+                    <!-- Stats Cards -->
+                    <div class="stats-container">
+                        <div class="stat-card">
+                            <div class="stat-icon">📊</div>
+                            <h3>Modelos Entrenados</h3>
+                            <p class="stat-value" id="stat-modelos">-</p>
+                            <p class="stat-desc">ML + DL + PyTorch</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">📈</div>
+                            <h3>Activos Analizados</h3>
+                            <p class="stat-value" id="stat-activos">8</p>
+                            <p class="stat-desc">AAPL, MSFT, TSLA, AMZN, GOOGL, NVDA, META, NFLX</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">⏱️</div>
+                            <h3>Tiempo Ejecución</h3>
+                            <p class="stat-value" id="stat-tiempo">0s</p>
+                            <p class="stat-desc" id="stat-tiempo-desc">Proceso actual</p>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon">✅</div>
+                            <h3>Estado</h3>
+                            <p class="stat-value" id="stat-estado">Listo</p>
+                            <p class="stat-desc" id="stat-estado-desc">Sin procesos</p>
+                        </div>
+                    </div>
+
+                    <!-- Process Monitor -->
+                    <div class="monitor-section">
+                        <div class="monitor-header">
+                            <h3>Monitor de Procesos</h3>
+                            <span class="indicator" id="processIndicator"></span>
+                        </div>
+                        <div class="monitor-content">
+                            <p id="processStatus" class="process-status">Seleccione un proceso para comenzar</p>
+                            <div id="processLog" class="process-log"></div>
+                            <div id="progressBar" class="progress-bar" style="display: none;">
+                                <div class="progress-fill"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="actions-section">
+                        <h3>Acciones Rápidas</h3>
+                        <div class="action-buttons">
+                            <button class="action-btn btn-primary" onclick="ejecutarProceso('resultados')">
+                                <span>📊</span>
+                                <span>Generar Análisis</span>
+                            </button>
+                            <button class="action-btn btn-secondary" onclick="abrirPDF()">
+                                <span>📄</span>
+                                <span>Ver Informe PDF</span>
+                            </button>
+                            <button class="action-btn btn-success" onclick="cambiarSección('gráficos')">
+                                <span>📈</span>
+                                <span>Ver Gráficos</span>
+                            </button>
+                            <button class="action-btn btn-secondary" onclick="abrirReportesPDF()">
+                                <span>📑</span>
+                                <span>Ver PDF Reportes Financieros</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Graphics Section -->
+            <div class="section" id="gráficos-section">
+                <div class="section-header">
+                    <h2>Gráficos Generados</h2>
+                    <p>Visualizaciones del análisis financiero con datos reales</p>
+                    <p id="gráficosContador" class="stat-desc"></p>
+                </div>
+
+                <div class="gráficos-container">
+                    <div class="gráfico-grid" id="gráficosGrid">
+                        <div class="loading-placeholder">
+                            <div class="spinner"></div>
+                            <p>Cargando gráficos disponibles...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Metrics Section -->
+            <div class="section" id="métricas-section">
+                <div class="section-header métricas-header">
+                    <div>
+                        <h2>Métricas y Rendimiento</h2>
+                        <p>Análisis de performance y precisión de modelos</p>
+                    </div>
+                    <button id="btnActualizarMétricas" class="btn-primary" onclick="actualizarMétricas()">
+                        <span>🔄</span>
+                        <span>Actualizar Métricas</span>
+                    </button>
+                </div>
+
+                <div class="métricas-container">
+                    <div class="métrica-card">
+                        <h3>Modelos ML</h3>
+                        <div class="métrica-content" id="métricasML">
+                            <p>Cargando...</p>
+                        </div>
+                    </div>
+                    <div class="métrica-card">
+                        <h3>Modelos DL</h3>
+                        <div class="métrica-content" id="métricasDL">
+                            <p>Cargando...</p>
+                        </div>
+                    </div>
+                    <div class="métrica-card">
+                        <h3>Análisis NLP</h3>
+                        <div class="métrica-content" id="métricasNLP">
+                            <p>Cargando...</p>
+                        </div>
+                    </div>
+                    <div class="métrica-card">
+                        <h3>Reportes Financieros (10-K)</h3>
+                        <div class="métrica-content" id="métricasReportes">
+                            <p>Cargando...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal para visualizar PDF -->
+    <div id="pdfModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Informe Técnico PDF</h2>
+                <button class="modal-close" onclick="cerrarModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <iframe id="pdfViewer" src="" style="width: 100%; height: 600px; border: none;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div id="toastContainer" class="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="/static/js/utils.js"></script>
+    <script src="/static/js/dashboard.js"></script>
+</body>
+</html>

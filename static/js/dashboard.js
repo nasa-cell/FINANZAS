@@ -66,13 +66,15 @@ async function ejecutarProceso(proceso) {
         // Agregar log inicial
         agregarLog(`Iniciando proceso: ${proceso}`, 'info');
 
-        // Hacer la solicitud
+        // Hacer la solicitud: el servidor arranca el proceso en segundo plano y responde
+        // de inmediato con status "processing" (evita que hostings como Render corten la
+        // conexión si el proceso real tarda más que su límite de tiempo por request).
         const response = await fetch(`/${proceso}`);
         let data = await response.json();
 
         if (data.status === 'processing') {
             agregarLog(data.mensaje || '⏳ Proceso en curso...', 'info');
-            data = await esperarEntrenamiento();
+            data = await esperarProceso(proceso);
         }
 
         // Detener timer
@@ -145,10 +147,14 @@ async function ejecutarProceso(proceso) {
     }
 }
 
-async function esperarEntrenamiento() {
+/**
+ * Consulta por polling el avance de un proceso lanzado en segundo plano
+ * (ver /api/estado_proceso/<nombre> en el servidor) hasta que termine o falle.
+ */
+async function esperarProceso(proceso) {
     while (true) {
         await new Promise(resolve => setTimeout(resolve, 3000));
-        const response = await fetch('/api/estado-modelos');
+        const response = await fetch(`/api/estado_proceso/${proceso}`);
         const data = await response.json();
         if (data.status !== 'processing') return data;
     }

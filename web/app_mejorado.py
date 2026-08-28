@@ -10,6 +10,7 @@ import csv
 import subprocess
 import traceback
 import shutil
+import threading
 from pathlib import Path
 from datetime import datetime
 from typing import Dict, Any, Tuple
@@ -65,6 +66,38 @@ print("="*60 + "\n")
 # ============================================
 # FUNCIONES DE UTILIDAD
 # ============================================
+
+# Estado de los procesos largos (resultados, informes, modelos, reportes financieros),
+# ejecutados en un hilo aparte para no mantener la conexión HTTP abierta: hostings como
+# Render cortan requests que tardan demasiado y devuelven una página de error en HTML en
+# vez de la respuesta JSON que espera el dashboard. El cliente consulta el avance vía
+# polling en /api/estado_proceso/<nombre> en lugar de esperar la respuesta original.
+_LOCK_PROCESOS = threading.Lock()
+ESTADO_PROCESOS: Dict[str, Dict[str, Any]] = {}
+
+
+def _iniciar_proceso_en_segundo_plano(nombre: str, trabajo):
+    """Corre `trabajo` (sin argumentos, debe devolver un dict con al menos 'status')
+    en un hilo aparte y guarda su resultado en ESTADO_PROCESOS[nombre].
+    Devuelve False sin hacer nada si ese proceso ya está corriendo.
+    """
+    with _LOCK_PROCESOS:
+        if ESTADO_PROCESOS.get(nombre, {}).get('status') == 'processing':
+            return False
+        ESTADO_PROCESOS[nombre] = {'status': 'processing'}
+
+    def _ejecutar():
+        try:
+            resultado = trabajo()
+        except Exception as exc:
+            registrar_log(f"Excepción en {nombre} (segundo plano): {exc}", "ERROR")
+            resultado = {'status': 'error', 'error': str(exc)}
+        with _LOCK_PROCESOS:
+            ESTADO_PROCESOS[nombre] = resultado
+
+    threading.Thread(target=_ejecutar, daemon=True).start()
+    return True
+
 
 def registrar_log(mensaje: str, tipo: str = "INFO"):
     """Registra mensajes en consola y archivo"""
@@ -329,18 +362,18 @@ def health():
 
 @app.route('/resultados')
 def accion_resultados():
-    """Genera resultados del análisis"""
-    try:
-        registrar_log("⚙️  Generando resultados...")
+    """Genera resultados del análisis (en segundo plano; ver /api/estado_proceso/resultados)"""
+    registrar_log("⚙️  Generando resultados...")
 
-        # Verificar datos
-        hay_datos, archivos = verificar_datos()
-        if not hay_datos:
-            return jsonify({
-                'mensaje': 'Error',
-                'detalle': 'No hay datos en la carpeta data/. Cargue archivos CSV primero.'
-            }), 400
+    hay_datos, archivos = verificar_datos()
+    if not hay_datos:
+        return jsonify({
+            'status': 'error',
+            'mensaje': 'Error',
+            'detalle': 'No hay datos en la carpeta data/. Cargue archivos CSV primero.'
+        }), 400
 
+    def _trabajo():
         # Crear y ejecutar el pipeline de preprocesamiento + visualizaciones
         main_path = crear_main_simplificado("resultados")
         success, stdout, stderr = ejecutar_python_script(main_path)
@@ -348,79 +381,82 @@ def accion_resultados():
         if not success:
             error_msg = stderr or stdout or "Error desconocido"
             registrar_log(f"Error en resultados: {error_msg}", "ERROR")
-            return jsonify({
+            return {
+                'status': 'error',
                 'mensaje': 'Error',
                 'detalle': error_msg[-500:] if len(error_msg) > 500 else error_msg
-            }), 500
+            }
 
-        # Listar archivos generados
         archivos_resultado = []
         if RESULTADOS_DIR.exists():
             archivos_resultado = sorted([f.name for f in RESULTADOS_DIR.iterdir() if f.is_file()])
 
-        return jsonify({
+        return {
+            'status': 'completado',
             'mensaje': '✅ Resultados generados correctamente',
             'ruta': str(RESULTADOS_DIR),
             'archivos': archivos_resultado
-        })
+        }
 
-    except Exception as e:
-        registrar_log(f"Excepción en resultados: {str(e)}", "ERROR")
-        return jsonify({'error': str(e)}), 500
+    if not _iniciar_proceso_en_segundo_plano('resultados', _trabajo):
+        return jsonify({'status': 'processing', 'mensaje': 'Ya hay un proceso "resultados" en curso.'})
+    return jsonify({'status': 'processing', 'mensaje': '⚙️ Generando resultados...'})
 
 
 @app.route('/informes')
 def accion_informes():
-    """Genera informe PDF"""
-    try:
-        registrar_log("📄 Generando informe...")
+    """Genera informe PDF (en segundo plano; ver /api/estado_proceso/informes)"""
+    registrar_log("📄 Generando informe...")
 
-        # Verificar datos
-        hay_datos, archivos = verificar_datos()
-        if not hay_datos:
-            return jsonify({
-                'mensaje': 'Error',
-                'detalle': 'No hay datos. Ejecute "Resultados" primero.'
-            }), 400
+    hay_datos, archivos = verificar_datos()
+    if not hay_datos:
+        return jsonify({
+            'status': 'error',
+            'mensaje': 'Error',
+            'detalle': 'No hay datos. Ejecute "Resultados" primero.'
+        }), 400
 
-        # Crear y ejecutar el pipeline de generación del informe
+    def _trabajo():
         main_path = crear_main_simplificado("informes")
         success, stdout, stderr = ejecutar_python_script(main_path)
 
         if not success:
             error_msg = stderr or stdout or "Error desconocido"
             registrar_log(f"Error en informe: {error_msg}", "ERROR")
-            return jsonify({
+            return {
+                'status': 'error',
                 'mensaje': 'Error',
                 'detalle': error_msg[-500:] if len(error_msg) > 500 else error_msg
-            }), 500
+            }
 
         pdf_path = INFORMES_DIR / 'Informe_Tecnico.pdf'
-
-        return jsonify({
+        return {
+            'status': 'completado',
             'mensaje': '✅ Informe generado correctamente',
             'ruta': str(pdf_path),
             'existe': pdf_path.exists()
-        })
+        }
 
-    except Exception as e:
-        registrar_log(f"Excepción en informes: {str(e)}", "ERROR")
-        return jsonify({'error': str(e)}), 500
+    if not _iniciar_proceso_en_segundo_plano('informes', _trabajo):
+        return jsonify({'status': 'processing', 'mensaje': 'Ya hay un proceso "informes" en curso.'})
+    return jsonify({'status': 'processing', 'mensaje': '📄 Generando informe...'})
 
 
 @app.route('/generar_reportes_pdf')
 def accion_generar_reportes_pdf():
-    """Genera un PDF aparte con los extractos de reportes financieros (10-K) ya descargados"""
-    try:
-        registrar_log("📄 Generando PDF de reportes financieros...")
+    """Genera un PDF aparte con los extractos de reportes financieros (10-K) ya descargados
+    (en segundo plano; ver /api/estado_proceso/generar_reportes_pdf)"""
+    registrar_log("📄 Generando PDF de reportes financieros...")
 
-        ruta_json = RESULTADOS_DIR / 'reportes_financieros.json'
-        if not ruta_json.exists():
-            return jsonify({
-                'mensaje': 'Error',
-                'detalle': 'No hay datos de reportes financieros. Ejecute "Entrenar Modelos" primero.'
-            }), 400
+    ruta_json = RESULTADOS_DIR / 'reportes_financieros.json'
+    if not ruta_json.exists():
+        return jsonify({
+            'status': 'error',
+            'mensaje': 'Error',
+            'detalle': 'No hay datos de reportes financieros. Ejecute "Entrenar Modelos" primero.'
+        }), 400
 
+    def _trabajo():
         with open(ruta_json, encoding='utf-8') as f:
             resumen_reportes = json.load(f)
 
@@ -428,31 +464,32 @@ def accion_generar_reportes_pdf():
         pdf_path = INFORMES_DIR / 'Reportes_Financieros.pdf'
         generar_informe_reportes_financieros(resumen_reportes, str(pdf_path))
 
-        return jsonify({
+        return {
+            'status': 'completado',
             'mensaje': '✅ PDF de reportes financieros generado correctamente',
             'ruta': str(pdf_path),
             'existe': pdf_path.exists()
-        })
+        }
 
-    except Exception as e:
-        registrar_log(f"Excepción en generar_reportes_pdf: {str(e)}", "ERROR")
-        return jsonify({'error': str(e)}), 500
+    if not _iniciar_proceso_en_segundo_plano('generar_reportes_pdf', _trabajo):
+        return jsonify({'status': 'processing', 'mensaje': 'Ya hay un proceso "generar_reportes_pdf" en curso.'})
+    return jsonify({'status': 'processing', 'mensaje': '📄 Generando PDF de reportes financieros...'})
 
 
 @app.route('/modelos')
 def accion_modelos():
-    """Entrena modelos"""
-    try:
-        registrar_log("🧠 Entrenando modelos...")
+    """Entrena modelos (en segundo plano; ver /api/estado_proceso/modelos)"""
+    registrar_log("🧠 Entrenando modelos...")
 
-        # Verificar datos
-        hay_datos, archivos = verificar_datos()
-        if not hay_datos:
-            return jsonify({
-                'mensaje': 'Error',
-                'detalle': 'No hay datos. Ejecute "Resultados" primero.'
-            }), 400
+    hay_datos, archivos = verificar_datos()
+    if not hay_datos:
+        return jsonify({
+            'status': 'error',
+            'mensaje': 'Error',
+            'detalle': 'No hay datos. Ejecute "Resultados" primero.'
+        }), 400
 
+    def _trabajo():
         # Crear y ejecutar el pipeline de entrenamiento de modelos (ML + DL + PyTorch + NLP)
         main_path = crear_main_simplificado("modelos")
         success, stdout, stderr = ejecutar_python_script(main_path, timeout=7200)
@@ -460,24 +497,26 @@ def accion_modelos():
         if not success:
             error_msg = stderr or stdout or "Error desconocido"
             registrar_log(f"Error en modelos: {error_msg}", "ERROR")
-            return jsonify({
+            return {
+                'status': 'error',
                 'mensaje': 'Error',
                 'detalle': error_msg[-500:] if len(error_msg) > 500 else error_msg
-            }), 500
+            }
 
         archivos_modelos = []
         if MODELOS_DIR.exists():
             archivos_modelos = sorted([f.name for f in MODELOS_DIR.iterdir() if f.is_file()])
 
-        return jsonify({
+        return {
+            'status': 'completado',
             'mensaje': '✅ Modelos entrenados correctamente',
             'ruta': str(MODELOS_DIR),
             'archivos': archivos_modelos
-        })
+        }
 
-    except Exception as e:
-        registrar_log(f"Excepción en modelos: {str(e)}", "ERROR")
-        return jsonify({'error': str(e)}), 500
+    if not _iniciar_proceso_en_segundo_plano('modelos', _trabajo):
+        return jsonify({'status': 'processing', 'mensaje': 'Ya hay un proceso "modelos" en curso.'})
+    return jsonify({'status': 'processing', 'mensaje': '🧠 Entrenando modelos...'})
 
 
 @app.route('/eliminar')
@@ -545,6 +584,16 @@ def api_gráficos():
     except Exception as e:
         registrar_log(f"Error en API gráficos: {str(e)}", "ERROR")
         return jsonify({'error': str(e)}), 500
+
+
+@app.route('/api/estado_proceso/<nombre>')
+def api_estado_proceso(nombre):
+    """Consulta el avance de un proceso largo (resultados, informes, modelos,
+    generar_reportes_pdf) que se lanzó en segundo plano. El dashboard hace polling aquí
+    en vez de esperar la respuesta original de /<proceso>."""
+    with _LOCK_PROCESOS:
+        estado = ESTADO_PROCESOS.get(nombre, {'status': 'sin_iniciar'})
+    return jsonify(estado)
 
 
 @app.route('/api/estado')

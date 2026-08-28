@@ -521,30 +521,36 @@ def accion_modelos():
 
 @app.route('/eliminar')
 def accion_eliminar():
-    """Limpia datos"""
+    """Elimina los PDFs y gráficos generados. No toca las métricas (csv/json en
+    resultados/) ni los modelos entrenados (modelos/): esos se conservan para poder
+    regenerar el informe o ver las métricas sin tener que reentrenar todo de nuevo."""
     try:
-        registrar_log("🗑️  Limpiando datos...")
+        registrar_log("🗑️  Limpiando PDFs y gráficos...")
 
-        # Eliminar PDF
-        pdf_path = INFORMES_DIR / 'Informe_Tecnico.pdf'
-        if pdf_path.exists():
-            pdf_path.unlink()
-            registrar_log("PDF eliminado")
+        for nombre_pdf in ('Informe_Tecnico.pdf', 'Reportes_Financieros.pdf'):
+            pdf_path = INFORMES_DIR / nombre_pdf
+            if pdf_path.exists():
+                pdf_path.unlink()
+                registrar_log(f"{nombre_pdf} eliminado")
 
-        # Limpiar resultados
+        extensiones_grafico = ('.png', '.jpg', '.jpeg')
+
         if RESULTADOS_DIR.exists():
-            shutil.rmtree(RESULTADOS_DIR)
-            RESULTADOS_DIR.mkdir(exist_ok=True)
-            registrar_log("Directorio de resultados limpiado")
-
-        # Limpiar modelos
-        if MODELOS_DIR.exists():
-            for archivo in MODELOS_DIR.glob("*"):
-                if archivo.is_file():
+            for archivo in RESULTADOS_DIR.glob("*"):
+                if archivo.is_file() and archivo.suffix.lower() in extensiones_grafico:
                     archivo.unlink()
-            registrar_log("Modelos eliminados")
+            registrar_log("Gráficos de resultados/ eliminados")
 
-        return jsonify({'mensaje': '✅ Datos eliminados correctamente'})
+        # Copias de los gráficos servidas por /api/gráficos: se borran también para que
+        # no quede una versión vieja disponible después de la limpieza.
+        static_data = STATIC_DIR / 'data'
+        if static_data.exists():
+            for archivo in static_data.glob("*"):
+                if archivo.is_file() and archivo.suffix.lower() in extensiones_grafico:
+                    archivo.unlink()
+            registrar_log("Copias de gráficos en static/data/ eliminadas")
+
+        return jsonify({'mensaje': '✅ PDFs y gráficos eliminados (métricas y modelos se conservan)'})
 
     except Exception as e:
         registrar_log(f"Excepción en eliminación: {str(e)}", "ERROR")
